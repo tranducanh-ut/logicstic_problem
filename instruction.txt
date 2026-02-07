@@ -1,0 +1,17 @@
+vào:https://overpass-turbo.eu/
+ nhập code:
+[out:json][timeout:180];
+(
+  // Lấy tất cả các đối tượng (đường, địa điểm, công trình) trong bán kính 10km
+  nwr(around:10000, 10.7725, 106.6980);
+);
+// Xuất kết quả chi tiết
+out body;
+>;
+out skel qt;
+chọn export json
+
+
+
+
+

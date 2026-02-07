@@ -1,0 +1,2 @@
+total_orders,ch_success_rate,avg_query_time_ms,total_processing_time_s,graph_nodes,graph_edges,output_file
+2403,99.6%,31.1,2698.7,146300,341411,uds-orders-with-ch-results.csv
